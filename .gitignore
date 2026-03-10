@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Node
+node_modules/
+.nuxt/
+.output/
+dist/
+.pnpm-store/
+
+# Docker volumes (local data)
+postgres_data/
+minio_data/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs
+*.log
+logs/
+
+# Alembic (keep versions but ignore pyc)
+backend/alembic/versions/__pycache__/
